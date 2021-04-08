@@ -15,7 +15,5 @@ Welcome to the nju_cs_21 wiki!
 
 [2021计算机科学与技术考研初试经验杂谈（南京大学）by Absoler](https://zhuanlan.zhihu.com/p/353460443)
 
-[南京大学2021计算机复试经验贴 by Absoler](https://zhuanlan.zhihu.com/p/361561170)
-
 ## 相关链接
 [知乎问题：2022 考研，想考南大计算机，该如何准备？](https://www.zhihu.com/question/450816971)
