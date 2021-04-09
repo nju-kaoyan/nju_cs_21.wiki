@@ -15,5 +15,17 @@ Welcome to the nju_cs_21 wiki!
 
 [2021计算机科学与技术考研初试经验杂谈（南京大学）by Absoler](https://zhuanlan.zhihu.com/p/353460443)
 
+[21考研南京大学cs学硕经验 by 看我的，任意门！](https://github.com/nju-kaoyan/nju_cs_21/blob/main/21考研南京大学CS学硕经验.md)
+
+[21cs考研经验帖 by 萌新](https://github.com/nju-kaoyan/nju_cs_21/blob/main/经验贴.md)
+
+[21双非一战南大cs经验帖 by Devotion](https://github.com/nju-kaoyan/nju_cs_21/blob/main/双非一战.md)
+
+[21cs考研经验帖 by 半](https://github.com/nju-kaoyan/nju_cs_21/blob/main/经验贴%20By%20半.md)
+
+[21cs考研经验帖 by 一只白乌鸦](https://www.zhihu.com/question/450816971/answer/1826493604)
+
+[21cs考研经验帖 by Echo](https://www.zhihu.com/question/450816971/answer/1820802573)
+
 ## 相关链接
 [知乎问题：2022 考研，想考南大计算机，该如何准备？](https://www.zhihu.com/question/450816971)
