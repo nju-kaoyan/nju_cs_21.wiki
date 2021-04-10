@@ -27,7 +27,7 @@ Welcome to the nju_cs_21 wiki!
 
 [21cs考研经验帖 by Echo](https://www.zhihu.com/question/450816971/answer/1820802573)
 
-[21跨考南大cs经验帖 by 宸·语] (https://zhuanlan.zhihu.com/p/363812657)
+[21跨考南大cs经验帖 by 宸·语](https://zhuanlan.zhihu.com/p/363812657)
 
 ## 相关链接
 [知乎问题：2022 考研，想考南大计算机，该如何准备？](https://www.zhihu.com/question/450816971)
