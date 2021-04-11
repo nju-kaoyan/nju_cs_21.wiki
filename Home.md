@@ -29,5 +29,7 @@ Welcome to the nju_cs_21 wiki!
 
 [21跨考南大cs经验帖 by 宸·语](https://zhuanlan.zhihu.com/p/363812657)
 
+[双非通信跨考南大CS学硕复试逆袭经验贴 by z472421519](https://github.com/nju-kaoyan/nju_cs_21/blob/main/%E5%8F%8C%E9%9D%9E%E9%80%9A%E4%BF%A1%E8%B7%A8%E8%80%83%E5%AD%A6%E7%A1%95%E5%A4%8D%E8%AF%95%E9%80%86%E8%A2%AD%E7%BB%8F%E9%AA%8C%E8%B4%B4.md)
+
 ## 相关链接
 [知乎问题：2022 考研，想考南大计算机，该如何准备？](https://www.zhihu.com/question/450816971)
