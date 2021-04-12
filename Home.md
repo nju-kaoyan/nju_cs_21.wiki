@@ -33,5 +33,7 @@ Welcome to the nju_cs_21 wiki!
 
 [2021考研经历回顾 by 方桑](https://github.com/nju-kaoyan/nju_cs_21/blob/main/2021%E8%80%83%E7%A0%94%E7%BB%8F%E5%8E%86%E5%9B%9E%E9%A1%BE.md)
 
+[21cs考研经验帖 by 杰瑞](https://github.com/nju-kaoyan/nju_cs_21/blob/main/jy%20by%20%E6%9D%B0%E7%91%9E.md)
+
 ## 相关链接
 [知乎问题：2022 考研，想考南大计算机，该如何准备？](https://www.zhihu.com/question/450816971)
